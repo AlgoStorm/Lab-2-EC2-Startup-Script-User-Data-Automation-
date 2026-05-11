@@ -1,0 +1,42 @@
+
+# =============================================
+# .gitignore for Terraform + EC2 Lab Project
+# =============================================
+
+# ==================== Terraform ====================
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+crash.log
+crash.*.log
+*.tfplan
+
+# Terraform variables (often contain secrets)
+*.tfvars
+*.tfvars.json
+
+# Lock file (usually safe to commit, but many ignore it)
+.terraform.lock.hcl
+
+# ==================== Scripts / Logs ====================
+*.log
+startup.log
+user_data.log
+
+# ==================== General / OS ====================
+.DS_Store
+.DS_Store?
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
